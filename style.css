@@ -34,10 +34,113 @@
 
     background-image: url("./images/halie-west-25xggax4bSA-unsplash.jpg");
     background-size: cover;
-    width: clamp(250px, 40vw, 750px);
+    width: clamp(200px, 40vw, 750px);
     min-height: 100vh;
+
+    color: white;
+}
+
+.image-header-content {
+    font-family: "Norse Bold";
+    font-size: clamp(3rem, 7vw, 6rem);
+    
+    width: 100%;
+    text-align: center;
+
+    margin-top: 25vh;
+    padding: 2rem 0;
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-header-logo {
+    background-image: url("./images/odin-lined.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    max-width: 100%;
+    width: 25%;
+    height: clamp(100px, 11vh, 200px);
+    display: block;
 }
 
 .image-credits {
+    font-weight: lighter;
     padding-bottom: 2rem;
+}
+
+.image-credits a {
+    text-decoration: underline;
+    color: white;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: clamp(1rem, 5vh, 2rem);
+
+    background-color: #f7f7f7;
+}
+
+.main-header {
+    font-size: 2rem;
+    font-weight: 500;
+    
+    padding-top: 20vh;
+    padding-bottom: 3rem;
+
+    padding-left: clamp(1rem, 3vw, 2rem);
+}
+
+.main-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-form-fields {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 2.5rem;
+
+    background-color: white;
+
+    padding: 2rem 3rem;
+}
+
+.form-field {
+    display: flex;
+    flex-flow: column nowrap;
+
+    width: 40%;
+
+    gap: 0.25rem;
+}
+
+.form-field-header {
+    font-size: 2rem;
+    font-weight: 500;
+    
+    width: 100%;
+}
+
+.form-field label {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #555;
+    letter-spacing: 0.25rem;
+}
+
+.form-field input {
+    min-width: 100%;
+    font-size: 1.25rem;
+}
+
+.main-form-create-account,
+.main-form-login {
+    padding-left: clamp(1rem, 3vw, 2rem);
 }
